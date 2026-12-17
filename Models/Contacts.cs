@@ -16,7 +16,6 @@ namespace PhoneBookApp.Models
 
         [EmailAddress(ErrorMessage = "Geçerli bir e-posta giriniz")]
         public string? Email { get; set; }
-        // Yeni ilişki: her kişi bir ekibe ait olabilir
         public int? TeamId { get; set; }
         public Team? Team { get; set; }
     }
