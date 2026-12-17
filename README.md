@@ -2,6 +2,8 @@
 
 ASP.NET Core MVC ile yazılmış, rol tabanlı yetkilendirme kullanan telefon rehberi.
 
+![Kişi listesi](docs/ekran.png)
+
 ## Özellikler
 
 - Kişi ekleme, düzenleme, silme ve detay görüntüleme
